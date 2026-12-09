@@ -1,0 +1,357 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #080b16;
+    color: white;
+}
+/* Navigation */
+header {
+    width: 100%;
+    padding: 25px 8%;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+.logo span {
+    color: #8b5cf6;
+}
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+.nav-links a {
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.nav-links a:hover {
+    color: #8b5cf6;
+}
+.nav-button {
+    background: #8b5cf6;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+/* Hero Section */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 50px 8%;
+}
+.hero-content {
+    max-width: 700px;
+}
+.intro {
+    color: #8b5cf6;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+.hero h1 {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+.hero h1 span {
+    color: #8b5cf6;
+}
+.hero h2 {
+    font-size: 25px;
+    color: #c4b5fd;
+    margin-bottom: 20px;
+}
+.description {
+    color: #aaa;
+    line-height: 1.8;
+    font-size: 17px;
+    max-width: 550px;
+}
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+.primary-btn,
+.secondary-btn {
+    padding: 14px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.primary-btn {
+    background: #8b5cf6;
+    color: white;
+}
+.secondary-btn {
+    border: 1px solid #8b5cf6;
+    color: white;
+}
+.primary-btn:hover,
+.secondary-btn:hover {
+    transform: translateY(-3px);
+}
+/* GENERAL SECTION STYLING */
+section {
+    padding: 90px 8%;
+}
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.section-heading p {
+    color: #8b5cf6;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+.section-heading h2 {
+    font-size: 38px;
+}
+.section-heading span {
+    color: #8b5cf6;
+}
+/* ABOUT SECTION */
+.about-content {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+}
+.about-text h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+.about-text p {
+    color: #aaa;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+/* SERVICES SECTION */
+.services {
+    background: #0d1222;
+}
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+.service-card {
+    background: #151c30;
+    padding: 35px 25px;
+    border-radius: 12px;
+    border: 1px solid #252d45;
+    transition: 0.3s;
+}
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: #8b5cf6;
+}
+.service-card h3 {
+    margin-bottom: 15px;
+    color: #c4b5fd;
+}
+.service-card p {
+    color: #aaa;
+    line-height: 1.7;
+}
+/* PROJECTS SECTION */
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+.project-card {
+    background: #151c30;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #252d45;
+}
+.project-image {
+    height: 180px;
+    background: linear-gradient(135deg, #312e81, #8b5cf6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    font-weight: bold;
+}
+.project-info {
+    padding: 25px;
+}
+.project-info h3 {
+    margin-bottom: 12px;
+}
+.project-info p {
+    color: #aaa;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+.project-info span {
+    color: #a78bfa;
+    font-size: 13px;
+}
+/* CONTACT SECTION */
+.contact {
+    text-align: center;
+    background: #0d1222;
+}
+.contact > p {
+    color: #aaa;
+    margin-bottom: 30px;
+}
+.contact-button {
+    display: inline-block;
+    background: #8b5cf6;
+    padding: 15px 25px;
+    border-radius: 7px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.contact-button:hover {
+    background: #6d28d9;
+}
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #888;
+    border-top: 1px solid #252d45;
+}
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+    .nav-links {
+        gap: 12px;
+        font-size: 12px;
+    }
+    .nav-button {
+        display: none;
+    }
+    .hero h1 {
+        font-size: 42px;
+    }
+    .hero h2 {
+        font-size: 20px;
+    }
+    .service-container,
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+    .section-heading h2 {
+        font-size: 30px;
+    }
+    section {
+        padding: 70px 6%;
+    }
+}
+/* HAMBURGER MENU */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        position: relative;
+    }
+    .menu-toggle {
+        display: block;
+    }
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 65px;
+        right: 0;
+        background: #151c30;
+        flex-direction: column;
+        padding: 25px;
+        border-radius: 10px;
+        z-index: 1000;
+    }
+    .nav-links.show {
+        display: flex;
+    }
+    .nav-links li {
+        padding: 10px 0;
+    }
+    .nav-button {
+        display: none;
+    }
+}
+.animated-title span {
+    color: #8b5cf6;
+    border-right: 3px solid #8b5cf6;
+    padding-right: 5px;
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+}
+/* SCROLL REVEAL ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+.contact-content {
+    text-align: center;
+    max-width: 650px;
+    margin: 30px auto;
+}
+
+.contact-content h3 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.contact-content p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.contact-details {
+    margin: 25px 0;
+}
+
+.contact-button {
+    display: inline-block;
+    background: #8b5cf6;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact-button:hover {
+    transform: translateY(-4px);
+    opacity: 0.85;
+}
